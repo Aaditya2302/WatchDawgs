@@ -1,6 +1,6 @@
 # WatchDawgs - GitHub Credential Leak Detection
 
-\<badge color="warning">🚧 Work in Progress\</badge>
+<badge color="warning">🚧 Work in Progress</badge>
 
 **WatchDawgs** is an ongoing security-focused project aimed at identifying potentially exposed credentials in GitHub repositories.
 
